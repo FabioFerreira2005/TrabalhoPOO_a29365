@@ -1,0 +1,45 @@
+﻿<Window x:Class="TrabalhoPOO_HelpDeskPro_a29365.Views.NewTicketWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:TrabalhoPOO_HelpDeskPro_a29365.Views"
+        mc:Ignorable="d"
+        Title="Novo Pedido de Ajuda" Height="380" Width="400"
+        WindowStartupLocation="CenterScreen"
+        ResizeMode="NoResize"
+        x:Name="ticketWindow">
+    <Border Background="#D1FFC2" Padding="20">
+        
+        <StackPanel>
+            
+            <TextBlock Text="Descreva o Problema" 
+                       FontSize="18" FontWeight="Bold" 
+                       Margin="0,0,0,20"/>
+
+            <Label Content="Produto / Software:" 
+                   FontWeight="SemiBold"/>
+            
+            <TextBox Text="{Binding ProductName}" 
+                     Height="25" Margin="0,0,0,10"/>
+
+            <Label Content="Descrição detalhada:" 
+                   FontWeight="SemiBold"/>
+            
+            <TextBox Text="{Binding Description}" 
+                     Height="100" 
+                     TextWrapping="Wrap" 
+                     AcceptsReturn="True" 
+                     VerticalScrollBarVisibility="Auto"/>
+
+            <Button Content="Enviar Pedido" 
+                    Command="{Binding CreateCommand}"
+                    CommandParameter="{Binding ElementName=ticketWindow}" 
+                    Height="40" Margin="0,20,0,0"
+                    Background="#2196F3" 
+                    Foreground="White" 
+                    FontWeight="Bold"/>
+            
+        </StackPanel>
+    </Border>
+</Window>

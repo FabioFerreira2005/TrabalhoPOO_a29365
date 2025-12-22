@@ -1,0 +1,74 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ClassDiagram MajorVersion="1" MinorVersion="1">
+  <Class Name="TrabalhoPOO_HelpDeskPro_a29365.Models.Exceptions.UserAlreadyExistsException">
+    <Position X="16.75" Y="1.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Exceptions\HelpdeskExceptions.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TrabalhoPOO_HelpDeskPro_a29365.Models.Exceptions.InvalidLoginException">
+    <Position X="18.75" Y="2" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Exceptions\HelpdeskExceptions.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TrabalhoPOO_HelpDeskPro_a29365.Models.Assistance">
+    <Position X="8.5" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAgBAEAAAgAAAAAAAAAAAAAAAAABAAAIAAAAAIwAA=</HashCode>
+      <FileName>Models\Assistance.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TrabalhoPOO_HelpDeskPro_a29365.Models.Customer">
+    <Position X="10.25" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAABAAAAAQAAAAAAAAAAAAAAAAAAAAAABAA=</HashCode>
+      <FileName>Models\Customer.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TrabalhoPOO_HelpDeskPro_a29365.Models.Entity">
+    <Position X="10.25" Y="0.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAACAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Entity.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TrabalhoPOO_HelpDeskPro_a29365.Models.Helpdesk">
+    <Position X="14.75" Y="1" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAEEAABgAIAQAAAAAAgAAUIQAAAAQAAAQAAAAAAAIAA=</HashCode>
+      <FileName>Models\Helpdesk.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TrabalhoPOO_HelpDeskPro_a29365.Models.Operator">
+    <Position X="13" Y="6.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAQAABAAAAAQAAAABQCAACAAAAAAAAEAAAAAA=</HashCode>
+      <FileName>Models\Operator.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Class Name="TrabalhoPOO_HelpDeskPro_a29365.Models.Person">
+    <Position X="11.5" Y="3" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAACABAAAACQAAAAAAAAAAAAACAAAAAAAAAAA=</HashCode>
+      <FileName>Models\Person.cs</FileName>
+    </TypeIdentifier>
+  </Class>
+  <Enum Name="TrabalhoPOO_HelpDeskPro_a29365.Models.Enums.EvaluationRating">
+    <Position X="16.75" Y="3.5" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>ACAAAACAAAAAAAAAAAAAAAAAAAIAAAAIAAAAAAAAAAE=</HashCode>
+      <FileName>Models\Enums\EvaluationRating.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Enum Name="TrabalhoPOO_HelpDeskPro_a29365.Models.Enums.Status">
+    <Position X="18.75" Y="3.75" Width="1.5" />
+    <TypeIdentifier>
+      <HashCode>AAAAAAAAAAAgAAAAAAAAAAAAAAAAAAAAAAAAIBAAAAA=</HashCode>
+      <FileName>Models\Enums\Status.cs</FileName>
+    </TypeIdentifier>
+  </Enum>
+  <Font Name="Segoe UI" Size="9" />
+</ClassDiagram>

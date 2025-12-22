@@ -1,0 +1,47 @@
+﻿<Window x:Class="TrabalhoPOO_HelpDeskPro_a29365.Views.ResolveTicketWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Resolver Ticket" Height="450" Width="500"
+        WindowStartupLocation="CenterScreen"
+        x:Name="resWindow">
+
+    <Border Padding="20" Background="#D1FFC2">
+        <StackPanel>
+            <TextBlock Text="Detalhes do Pedido" FontWeight="Bold" FontSize="16"/>
+
+            <Border Background="White" BorderBrush="#CCC" 
+                    BorderThickness="1" Margin="0,5,0,15" Padding="10">
+                <StackPanel>
+                    <TextBlock Text="{Binding ProductName}" FontWeight="Bold" 
+                               Foreground="#555"/>
+                    
+                    <TextBlock Text="{Binding TicketDescription}" TextWrapping="Wrap" 
+                               Margin="0,5,0,0"/>
+                </StackPanel>
+            </Border>
+
+            <TextBlock Text="A Tua Solução / Resposta" 
+                       FontWeight="Bold" FontSize="16"/>
+            
+            <TextBox Text="{Binding SolutionText}" 
+                     Height="120" 
+                     TextWrapping="Wrap" 
+                     AcceptsReturn="True"
+                     Margin="0,5,0,20"/>
+
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Right">
+                <Button Content="Pegar (Em Progresso)" 
+                        Command="{Binding TakeTicketCommand}"
+                        CommandParameter="{Binding ElementName=resWindow}"
+                        Width="140" Height="35" Margin="0,0,10,0"/>
+
+                <Button Content="Finalizar e Fechar" 
+                        Command="{Binding CloseTicketCommand}"
+                        CommandParameter="{Binding ElementName=resWindow}"
+                        Width="140" Height="35" 
+                        Background="#FF9800"
+                        Foreground="White" FontWeight="Bold"/>
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</Window>
