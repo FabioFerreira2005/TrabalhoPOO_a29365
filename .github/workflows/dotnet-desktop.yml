@@ -16,10 +16,6 @@ jobs:
 
     runs-on: windows-latest
 
-    env:
-      # O nome EXATO do teu ficheiro de solução (visto na tua imagem)
-      Solution_Name: TrabalhoPOO_HelpDeskPro_a29365.sln
-
     steps:
     - name: Checkout
       uses: actions/checkout@v4
@@ -31,11 +27,5 @@ jobs:
       with:
         dotnet-version: 8.0.x
 
-    - name: Restore dependencies
-      run: dotnet restore $env:Solution_Name
-
-    - name: Build
-      run: dotnet build $env:Solution_Name --configuration $env:Configuration --no-restore
-
-    - name: Test
-      run: dotnet test $env:Solution_Name --configuration $env:Configuration --no-build --verbosity normal
+    - name: Run Tests
+      run: dotnet test TrabalhoPOO.Tests\TrabalhoPOO.Tests.csproj --configuration ${{ matrix.configuration }} --verbosity normal
